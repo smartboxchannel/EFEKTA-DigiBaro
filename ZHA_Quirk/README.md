@@ -1,1 +1,10 @@
+# EFEKTA-CO2-Smart-Monitor
 
+Инструкция по использованию кастомных quirk файлов:
+https://community.home-assistant.io/t/zigbee-guide-how-to-add-setup-local-custom-zha-device-handlers-also-known-as-quirks-in-the-zha-integration/683473#how-end-users-can-test-a-not-yet-merged-custom-quirk-in-zha-1
+
+Телеграм чат DIY Devices - https://t.me/diy_devices
+
+Продажа DIY Устройств - https://t.me/diydevmart
+
+Описание: http://efektalab.com/DigiBaro/
