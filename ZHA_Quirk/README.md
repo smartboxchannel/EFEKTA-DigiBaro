@@ -8,3 +8,5 @@ https://community.home-assistant.io/t/zigbee-guide-how-to-add-setup-local-custom
 Продажа DIY Устройств - https://t.me/diydevmart
 
 Описание: http://efektalab.com/DigiBaro/
+
+![EFEKTA DigiBaro](https://raw.githubusercontent.com/smartboxchannel/EFEKTA-DigiBaro/refs/heads/main/Images/EFEKTA-Digi-Baro.png)
